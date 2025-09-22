@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayk Ackerman</title>
+    <style>
+        /* CSS del index.html */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+        
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #0c0c0c;
+            color: #fff;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        #intro {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .greetings {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        .description {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: fadeIn 2s forwards 2s;
+        }
+
+        .button {
+            opacity: 0;
+            animation: fadeIn 2s forwards 4s;
+        }
+
+        .botones {
+            background-color: #ffc107;
+            color: #000;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .botones:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* CSS del flower.html */
+        #flower-page {
+            display: none;
+            height: 100vh;
+            width: 100%;
+            position: relative;
+        }
+
+        :root {
+            --light: #fef8ee;
+            --leaf-dark: #688b57;
+            --leaf-light: #83b582;
+            --stem-light: #94c361;
+            --stem-dark: #688b57;
+            --base-light: #528c31;
+            --base-dark: #375e18;
+            --flower-1: #c94055;
+            --flower-2: #e39126;
+            --flower-3: #9540c9;
+        }
+        
+        .night {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(to top, #000, #0c0c0c);
+        }
+        
+        .titulo {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5em;
+            text-align: center;
+            color: var(--light);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: showText 3s forwards;
+        }
+        
+        @keyframes showText {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        #lyrics {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            color: var(--light);
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .flowers {
+            position: absolute;
+            bottom: -50px;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+
+        .flower {
+            position: relative;
+            transform-origin: bottom center;
+            z-index: 1;
+        }
+        .flower--1 {
+            animation: growFlower1 5s forwards;
+            left: -150px;
+        }
+        .flower--2 {
+            animation: growFlower2 5s forwards 1s;
+            left: 0px;
+        }
+        .flower--3 {
+            animation: growFlower3 5s forwards 2s;
+            left: 150px;
+        }
+        
+        @keyframes growFlower1 {
+            0% { transform: scale(0); }
+            100% { transform: scale(1.2) rotate(-5deg); }
+        }
+        @keyframes growFlower2 {
+            0% { transform: scale(0); }
+            100% { transform: scale(1.1) rotate(5deg); }
+        }
+        @keyframes growFlower3 {
+            0% { transform: scale(0); }
+            100% { transform: scale(1.3) rotate(-3deg); }
+        }
+
+        .flower__leafs {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #ffeb3b;
+            border: 2px solid #ffc107;
+            box-shadow: 0 0 10px rgba(255, 255, 0, 0.5);
+            filter: drop-shadow(0 0 5px rgba(255, 255, 0, 0.5));
+        }
+
+        .flower__white-circle {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: #795548;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -
